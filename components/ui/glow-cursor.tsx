@@ -15,7 +15,7 @@ export default function GlowCursor() {
     const springY = useSpring(y, { stiffness: 50, damping: 12 });
 
     const defaultX = 240;
-    const defaultY = typeof window !== "undefined" ? (window.innerHeight / 2 - 120) : 0;
+    const defaultY = typeof window !== "undefined" ? (window.innerHeight / 2 - 240) : 0;
     useEffect(() => {
         function checkMobile() {
             setIsMobile(window.matchMedia("(max-width: 768px)").matches);

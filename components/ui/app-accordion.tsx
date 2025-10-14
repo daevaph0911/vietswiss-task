@@ -44,7 +44,7 @@ export default function SlidingAccordion() {
                     return (
                         <motion.div
                             key={panel.id}
-                            
+
                             onClick={() => setActiveId(panel.id)}
                             layout
                             className={`${panel.color} relative cursor-pointer flex items-center justify-center overflow-hidden`}
@@ -91,6 +91,7 @@ export default function SlidingAccordion() {
 
             {/*Tablet */}
             <Accordion
+                orientation="vertical"
                 type="single"
                 collapsible
                 className="w-full lg:hidden border-y border-wirz-line divide-y divide-wirz-line"

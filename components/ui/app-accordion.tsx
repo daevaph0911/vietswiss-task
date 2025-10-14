@@ -44,6 +44,7 @@ export default function SlidingAccordion() {
                     return (
                         <motion.div
                             key={panel.id}
+                            
                             onClick={() => setActiveId(panel.id)}
                             layout
                             className={`${panel.color} relative cursor-pointer flex items-center justify-center overflow-hidden`}
@@ -97,7 +98,7 @@ export default function SlidingAccordion() {
             >
                 {
                     panels.map(panel => (
-                        <AccordionItem value="item-1" className="relative " >
+                        <AccordionItem key={panel.title} value={panel.title} className="relative " >
                             <div className={`h-full w-1/4 right-0 absolute  bg-black -z-10`}
                                 style={{ background: `linear-gradient(to left, ${panel.color}, transparent)` }}
 

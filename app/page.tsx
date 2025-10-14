@@ -5,7 +5,7 @@ import Product from "@/components/layout/product";
 export default function Home() {
   return (
     <main className="divide-y divide-wirz-line">
-      {/* <Hero /> */}
+      <Hero />
       <DoorTeaser />
       <Product />
     </main>

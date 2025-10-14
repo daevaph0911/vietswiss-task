@@ -2,7 +2,7 @@
 import React, { useEffect, useRef, useState } from 'react'
 import GlowCursor from "@/components/ui/glow-cursor";
 import Image from 'next/image';
-import { motion, transform } from "framer-motion"
+import { motion } from "framer-motion"
 
 export default function Hero() {
     const sectionRef = useRef<HTMLElement | null>(null)
@@ -37,7 +37,7 @@ export default function Hero() {
                         }
                     }}
                 >
-                    What's
+                    What&apos;s
                 </motion.h1>
             </div>
             <div className='w-full flex items-center justify-end  bg-wirz-background relative'>
@@ -97,7 +97,7 @@ export default function Hero() {
             <div className='w-full gap-5 py-10 flex md:items-start md:flex-row flex-col md:justify-between px-[30px] text-[19px] bg-wirz-background'>
                 <span className='flex items-center gap-2 font-extrabold'><span>&bull;</span>New game</span>
                 <div className='flex flex-col gap-10 md:gap-40 max-w-[636px] '>
-                    <h3 className='font-extrabold text-[40px] md:text-[80px]'>What's up in the Hood?</h3>
+                    <h3 className='font-extrabold text-[40px] md:text-[80px]'>What&apos;s up in the Hood?</h3>
                     <p className='md:pl-20 md:font-extrabold'>Lorem ipsum dolor sit amet consectetur. Id risus ut ut sed tortor. Eget viverra vitae ultrices vulputate adipiscing sagittis mi phasellus. Eu nibh odio in pellentesque. Sit pretium elementum tellus ante non.</p>
                 </div>
             </div>

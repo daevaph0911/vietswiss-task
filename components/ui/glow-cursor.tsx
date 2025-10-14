@@ -62,7 +62,7 @@ export default function GlowCursor() {
             window.removeEventListener("pointermove", onPointerMove);
             if (timeout) clearTimeout(timeout);
         };
-    }, [x, y, isMobile]);
+    }, [x, y, defaultY, isMobile]);
 
     return (
         <div className="absolute inset-0 pointer-events-none overflow-hidden">
